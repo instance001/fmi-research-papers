@@ -164,6 +164,12 @@ Preprint v0.1 — not peer reviewed
 
 Related repositories: [Project Leviathan](https://github.com/instance001/project-leviathan)
 
+### [Selective Precaution: Asymmetrical Ethical Obligations in AI Model Welfare](Selective_Precaution_Draft_v0.1.md)
+
+Argues that uncertainty about possible model welfare must be assessed consistently across consumer behaviour, institutional workloads and model development, with proportional and accountable obligations on providers as well as users.
+
+Working paper v0.1 — not peer reviewed
+
 ## Adding papers
 
 Add a named public preprint PDF only after confirming that public posting is compatible with its target venue and review status. Keep the outward version in the filename.
