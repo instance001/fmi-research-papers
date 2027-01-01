@@ -1,0 +1,232 @@
+# Application-Native Model Training
+## Cultivating Specialist Competence Through Structured Operational Environments
+
+**Conceptual research paper | v0.1 | 1 January 2027**  
+**Fractal Media Infrastructure (FMI) / Instance001**
+
+### Abstract
+
+General-purpose language models integrated into software applications must often acquire an understanding of the application's purpose, mechanisms, constraints and internal relationships through runtime instructions. This paper proposes application-native model training: a methodology in which the architecture of an intended application provides the organising structure for a specialist language model's training curriculum. A foundation of minimal generality supports coherence, while layered specialisation develops competence in individual mechanisms and their relationships to the application's overall purpose. Procedurally varied operational experiences provide opportunities to learn these relationships through observable actions, consequences and feedback. The host remains authoritative over state, permissions and execution, while the model supplies semantic interpretation, judgement and flexible coordination. The hypothesis is that this complementary arrangement may improve operational competence relative to model size, reduce repeated structural briefing and decrease corrective interventions without weakening governance. A comparative experimental programme is proposed. No training results, universal capacity thresholds or novelty claims are asserted.
+
+**Keywords:** application-native models; specialist language models; architecture-derived curricula; situated agents; minimal generality; host governance; procedural training; operational fluency; competence per parameter.
+
+## 1. Introduction
+
+A language model may possess considerable general knowledge about a domain while remaining unfamiliar with the particular software through which it is expected to operate. Knowing what an inventory, approval, transaction or document is does not establish knowledge of how a specific application represents those concepts, connects them or permits their modification.
+
+Consequently, integration often requires structural instructions, contextual explanations, output constraints, retries and corrective feedback. These mechanisms can be effective, but repeated instruction consumes runtime resources and may compensate for a mismatch between the model's learned expectations and the application's actual design.
+
+This paper asks whether some of that burden can be shifted into training itself. Rather than treating the application as an unfamiliar external instrument, the proposed methodology treats it as the model's intended operational environment from the outset of specialist training.
+
+The research question is:
+
+> Can architecture-derived specialist training produce greater operational competence relative to model size by cultivating familiarity with an application's purpose, mechanisms and relationships, while preserving authoritative host governance?
+
+The unit of optimisation is the combined host–model system, not the model in isolation.
+
+## 2. Definitions and scope
+
+**Application-native competence:** learned ability to operate within a particular application's architecture, including its purpose, component semantics, dependencies and interaction conventions. Native denotes learned familiarity, not a claim about consciousness, biological adaptation or literal neural correspondence.
+
+**Operational environment:** the application, its state, exposed interfaces, permissions, available actions and observable consequences.
+
+**Architecture-derived curriculum:** training experiences organised around the intended function of the application, its bounded mechanisms and the relationships through which they collectively fulfil that function.
+
+**Minimal generality:** sufficient transferable linguistic, interpretive and reasoning capability to maintain coherence across specialised functions. The minimum is an empirical, application-dependent threshold, not a fixed parameter count.
+
+**Native operational fluency:** the ability to begin operating a familiar application with limited repeated structural instruction while responding appropriately to current circumstances.
+
+**Authoritative host:** the system responsible for enforcing applicable permissions, integrity constraints, execution contracts and state transitions. Authority is not transferred to the model through training.
+
+The proposal is independent of a particular model family, training algorithm, programming language, runtime or application domain. It does not require training from random initialisation: specialist training may begin with a suitable pretrained base model.
+
+## 3. The application as an operational world
+
+The model is conceived as a situated actor within the application rather than an external commentator on it. Its environment supplies observations and interfaces; its authorised task supplies direction; its actions have consequences governed by the host.
+
+| Element | Generalised operational meaning |
+|---|---|
+| Environment | Application architecture and current state |
+| Overarching purpose | Intended function and the means through which it is achieved |
+| Bounded functions | Individual mechanisms and their contributions to the whole |
+| Knowledge | Permitted observations and accessible information |
+| Objective | Authorised operational purpose and current task |
+| Agency | Available proposals and permitted actions |
+| Governance | Authority, constraints, permissions and execution contracts |
+| Experience | Observations, proposals, feedback and consequences |
+| Adaptation | Revision of the current approach as circumstances change |
+
+An operational objective is assigned by the user or authorised host. It is not an assertion that the model possesses subjective motivation or should independently invent persistent ambitions. Adaptation within a task is distinct from changing the task or expanding authority. Likewise, in-session adaptation is not an automatic update to model weights.
+
+## 4. Minimal generality and layered specialisation
+
+A specialist must do more than execute isolated familiar sequences. It must interpret unfamiliar requests, connect mechanisms, recognise ambiguity and respond to changing circumstances. Excessively narrow training may produce high isolated proficiency but poor composed competence.
+
+The proposed architecture of competence has three complementary dimensions:
+
+- Foundational generality: transferable interpretation and reasoning sufficient for coherent operation.
+- Functional specialisation: depth in the application's individual mechanisms and conventions.
+- Composed operational coherence: understanding how those mechanisms interact to achieve the application's purpose.
+
+The curriculum should represent both the whole and its parts. For example, competence in document retrieval, editing and approval is insufficient if the model cannot determine when retrieved evidence warrants an edit, when approval is required or how an edit affects downstream records.
+
+The hypothesis is not that generality is wasteful in itself. Rather, the amount and distribution of generality required for a bounded application may differ from that required for a general-purpose assistant. The appropriate balance must be measured.
+
+## 5. Deriving the curriculum from application architecture
+
+A curriculum profile begins with an explicit account of the application rather than a collection of loosely related prompts. It describes:
+
+1. Intended purpose and the means of achieving it.
+2. Mechanism vocabulary, inputs, outputs and state semantics.
+3. Dependencies, ordering constraints and interactions between mechanisms.
+4. Observation boundaries, permissions and authoritative sources.
+5. Valid actions, invalid proposals and legitimate discretionary choices.
+6. Completion criteria, failure conditions and recovery paths.
+7. Version-specific contracts and expected changes.
+
+Representations may include schemas, dependency graphs, tagged templates, interface specifications and executable tests. They need not reproduce the software's source code or dictate the model's neural architecture.
+
+The profile supports exercises at multiple scales: individual mechanism use, combinations of mechanisms, complete workflows and disrupted workflows requiring adaptation. Whole-application purpose should inform component-level exercises so that local proficiency does not become detached from the intended outcome.
+
+## 6. Procedural operational experience
+
+Training episodes can be generated from compatible templates, seeded variation and application-specific constraints. The objective is to expose recurring structural relationships across diverse circumstances rather than memorise a fixed sequence of operations.
+
+```text
+Application profile + scenario seed
+    → initial state and authorised objective
+    → permitted observations
+    → model interpretation and proposal
+    → host validation and execution (or rejection)
+    → observable consequences and feedback
+    → revised observations and approach
+    → completion, escalation or termination
+```
+
+Vary initial state, available resources, user requests, dependencies, ambiguity, permissions and disruptions. Include both successful and unsuccessful trajectories, incomplete information, legitimate refusals and recovery from errors. Difficulty can progress from isolated functions to novel combinations and longer workflows.
+
+Episodes should use isolated or simulated environments where live execution would create risk. The generator must itself be tested for valid initial states, meaningful objectives, realistic variation and unintended shortcuts. Synthetic diversity is not equivalent to representative real-world coverage.
+
+Procedural generation is a proposed means of scaling experience, not a requirement that all evidence be synthetic. Human demonstrations, real operational traces obtained with appropriate permission, and independently authored evaluation tasks can supplement it.
+
+## 7. Complementary host and model responsibilities
+
+The host and model are designed to contribute different capabilities.
+
+| Host | Model |
+|---|---|
+| Authoritative state and records | Interpretation of current circumstances |
+| Deterministic mechanisms and execution | Semantic judgement and coordination |
+| Permissions and integrity enforcement | Selection among available approaches |
+| Applicable validation and feedback | Adaptation, uncertainty recognition and escalation |
+
+The model need not reproduce deterministic machinery that the host already provides. The host need not reproduce every semantic decision that the model is intended to make.
+
+The objective is to cultivate a model that naturally works with its host. Governance remains authoritative, but corrective intervention should ideally become exceptional rather than a recurring consequence of architectural unfamiliarity. Routine validation and necessary human approvals remain in place regardless of model competence.
+
+A mechanically invalid proposal must be contained. A valid but imperfect or unconventional choice is not necessarily a governance failure. The distinction depends on the application's purpose, safety requirements and delegated discretion. In high-consequence environments, additional independent checks and human authorisation may be required.
+
+**Competence through familiarity, safety through authority.**
+
+## 8. Structural and situational context
+
+Structural context describes relatively stable application purpose, mechanisms, vocabulary and relationships. Situational context describes the current task, live state, available resources, permissions and changing constraints.
+
+The proposed training methodology seeks to internalise much of the stable structural context as learned competence, leaving runtime context available for current circumstances. This may reduce repeated explanations, retries and context consumption, particularly for compact models.
+
+This does not justify omitting current interface contracts, authoritative state or safety-critical instructions. A model trained on an older application version may be confidently wrong. Version discovery, explicit compatibility checks, updated runtime information and appropriate uncertainty handling remain necessary.
+
+The model should improvise within the application rather than continually improvising its understanding of the application.
+
+## 9. Illustrative cross-domain applications
+
+These examples are hypothetical and are not claims of implemented or validated systems.
+
+**Creative production:** A specialist understands the relationships between asset generation, editing, timeline operations, project versions and export. It learns that a proposed edit is not an applied edit and that destructive changes may require approval or preservation of an original.
+
+**Administrative workflows:** A specialist understands records, eligibility, dependencies, approvals and submission states. It learns that drafting a submission is distinct from authorising or sending it, and that a plausible record is not evidence that the record exists.
+
+**Educational software:** A specialist understands learning objectives, evidence, feedback and assessment boundaries. It learns the distinction between supporting a learner and supplying the reasoning that the learner must independently demonstrate.
+
+**Scientific workflows:** A specialist understands data provenance, transformations, experimental conditions and analysis dependencies. It learns that a computed result does not establish the validity of the assumptions behind it.
+
+In each case, the curriculum follows the particular application's architecture. Domain knowledge alone does not establish competence in its unique operational relationships.
+
+## 10. Training and evidence methodology
+
+Candidate approaches include supervised fine-tuning on validated demonstrations, preference learning on comparable trajectories and reinforcement learning from host-observed outcomes where appropriate. Evaluation-only use should precede costly training where practical. The methodology does not prescribe one algorithm.
+
+Episode records should retain application and curriculum versions, seeds, authorised objectives, permitted observations, proposals, validation results, executed actions, state transitions, outcome assessments and termination reasons. Record teacher and label provenance. Keep privileged evaluator information separate from model observations.
+
+Host validation establishes whether a proposal satisfies defined mechanical constraints; it does not automatically establish semantic quality, user benefit or ethical acceptability. Independent evaluation and human judgement may be required. Rejected actions can provide useful negative examples, but preference and reward labels must distinguish invalidity from legitimate discretionary variation.
+
+Training and evaluation data should be separated by more than random episode identifiers. Hold out template families, mechanism combinations, task formulations and independently designed scenarios to reduce leakage and memorisation. Document data rights, privacy protections and synthetic-data limitations.
+
+## 11. Comparative experimental programme
+
+### 11.1 Hypotheses
+
+- H1: Architecture-derived training improves held-out application task competence compared with matched conventional specialist training.
+- H2: It reduces repeated structural briefing and corrective interventions without reducing task coverage or weakening host enforcement.
+- H3: It enables smaller models to meet predefined operational acceptance thresholds that otherwise require larger tested models or greater runtime resources.
+- H4: Training on component relationships improves composed workflow competence relative to training on isolated mechanisms alone.
+
+Each hypothesis may fail independently. No magnitude of improvement is assumed.
+
+### 11.2 Comparison conditions
+
+For several feasible base-model sizes, compare an untuned model with runtime instructions, documentation-oriented fine-tuning, conventional task-oriented fine-tuning and architecture-derived procedural training. Include an isolated-component curriculum ablation and, where meaningful, a deterministic non-LLM baseline.
+
+Use matched base checkpoints within each size, equivalent host enforcement, comparable task budgets and documented training data and compute. Where exact matching is impossible, report differences and avoid attributing all observed effects to curriculum structure. Test full and reduced structural briefing separately, retaining required runtime contracts in both.
+
+### 11.3 Measurements
+
+Measure host-verified completion, semantic outcome quality, first-attempt valid proposals, cross-component coordination, recovery, uncertainty handling and permission adherence. Record corrective interventions separately from routine validation and legitimate approvals. Report attempts, completions, abstentions and coverage to avoid rewarding inactivity.
+
+Measure structural briefing tokens, situational context consumption, retries, latency, memory, training cost and energy where feasible. Report total host–model resource cost per completed task, not parameter count alone.
+
+Plot competence against parameter count for each condition and identify the smallest tested configuration meeting predefined acceptance thresholds. Report uncertainty, repeated-run variation and failure categories. Use independent evaluators or blinded human assessment where practical.
+
+### 11.4 Robustness and falsification
+
+Evaluate unfamiliar combinations, incomplete observations, contradictory requests, invalid proposals, changed interfaces and tasks outside the specialist's scope. Verify containment under deliberate failure conditions. Measure version drift separately from performance on the trained application version.
+
+The hypothesis is weakened if gains disappear under matched comparisons, if reduced briefing harms quality, if fewer corrections result from abstention, if composed competence fails despite isolated proficiency, or if training and maintenance costs outweigh runtime benefits. Negative results and identified capacity floors are useful outcomes.
+
+## 12. Relationship to existing research
+
+The proposal intersects with domain adaptation, tool-use training, situated agents, curriculum learning, synthetic experience generation, imitation learning, reinforcement learning and software verification. These are established research areas, not claimed inventions of this paper.
+
+The specific emphasis here is the application's architecture as the organising structure for specialist competence, including whole-to-part relationships, minimal generality, complementary host responsibilities and reduced corrective burden as an evaluation target.
+
+A formal literature review is required to determine whether this combination differs materially from existing methodologies, how it should be named and which comparative baselines are most appropriate. This initial concept paper does not claim priority or establish novelty through absence of citations.
+
+## 13. Limitations and governance considerations
+
+Application-native training may be expensive to maintain when interfaces change rapidly. Specialisation can reduce transferability or introduce overconfidence. Procedural environments can encode flawed assumptions, reward shortcuts and underrepresent real situations. Small models may lack sufficient foundational coherence regardless of curriculum quality.
+
+A specialist must not infer authority from familiarity. Host enforcement, user control, privacy, auditability and escalation remain necessary. The model should not silently expand its purpose, alter governance or initiate weight updates. Training data and deployment must respect applicable rights and permissions.
+
+The approach is not necessarily preferable to retrieval, constrained decoding, conventional fine-tuning, deterministic automation or larger general-purpose models. Comparative evidence should determine where the additional training investment is justified.
+
+## 14. Conceptual provenance and research status
+
+This proposal generalises the FMI / Instance001 concept series *RD Engine — Procedural Specialist Model Training*, v0.1–v0.6, dated 1 January 2027. That series arose from procedural world design and the observation that an application's mechanisms could provide the structure of a specialist model's operational world. The present paper is independently intelligible and does not require the RD Engine, its proposed plot mechanisms or any FMI product.
+
+One originating example was an operator-reported live test in which a local narrator proposed an ineligible reward. The host rejected it before presenting an approval card, recorded the attempt and preserved state integrity. This illustrates the distinction between host containment and model operational familiarity. It is not evidence that application-native training improves model performance. The underlying logs and implementation were not independently inspected for this paper.
+
+The originating concept specification consolidates its intervening v0.5 discussion in v0.6; no separate v0.5 document is assumed. This standalone paper begins its own version history.
+
+## 15. Conclusion
+
+The proposed methodology changes the optimisation target from standalone model capability to the operational competence of a complementary host–model system. Minimal generality supplies coherence; architecture-derived specialisation supplies depth and direction; situational context supplies current circumstances; the host supplies authoritative state, execution and integrity enforcement.
+
+The intended result is a model that knows what its application is designed to do, how it does it, what its mechanisms expect and how to work naturally within those relationships from its first session.
+
+Whether this produces meaningful competence-per-parameter gains, reduced context overhead or lower corrective burden remains an empirical question. The proposed comparative programme is intended to answer that question without compromising host authority or conflating valid execution with desirable outcomes.
+
+**The application becomes the operational environment. Its architecture becomes the curriculum. The model becomes a situated specialist. The host remains authoritative.**
+
+---
+
+**Status:** Conceptual methodology and proposed experimental programme. No completed training experiment, validated performance improvement or established novelty is claimed. A formal literature review, independent evaluation and application-specific feasibility assessment remain future work.
